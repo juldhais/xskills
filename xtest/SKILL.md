@@ -7,7 +7,7 @@ description: Write and run tests following the project's docs/TESTS.md. Use when
 Test the change against the rules in `docs/TESTS.md`.
 
 ## Steps
-1. Read `docs/TESTS.md`, `AGENTS.md` and `docs/CODE.md`. If `docs/TESTS.md` is missing, stop and suggest `/xinit`.
+1. Read `docs/TESTS.md`, `CLAUDE.md` and `docs/CODE.md`. If `docs/TESTS.md` is missing, stop and suggest `/xinit`.
 2. Find the scope: the target the user named, else the uncommitted changes and the branch diff against the default branch. If nothing is found, ask with AskUserQuestion.
 3. For each changed behaviour, pick the levels `docs/TESTS.md` requires. List missing tests (new logic, new endpoints, bug fixes without a failing-first test).
 4. Write the missing tests in the documented location, naming and style. Follow its rules on mocks, fixtures and test data. Reuse existing fixtures and helpers.

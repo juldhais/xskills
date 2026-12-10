@@ -6,7 +6,7 @@ description: Test a web app feature in a real browser against a throwaway mock b
 # xtest-browser
 Verify web features in a real browser without the real backend.
 
-1. Find how to run the app (`AGENTS.md`, `docs/`, README, package/project files). Ask if the dev command, API URL setting or login flow is unclear.
+1. Find how to run the app (`CLAUDE.md`, `docs/`, README, package/project files). Ask if the dev command, API URL setting or login flow is unclear.
 2. Read the feature's UI code, its API client, and the backend contract (routes, request/response types) so the mock matches the real API.
 3. Write a dependency-free mock server in the scratchpad directory, never in the repo. Use a free port (check with `netstat`). Add CORS headers and answer `OPTIONS`. Implement login (a user with the needed permissions), the feature's routes (list, filters, create, update, delete), lookup routes, and an empty `[]` or `{}` for anything else. Log every request to a file.
 4. Install dependencies if missing. Start the mock and the dev server in the background, pointing the app at the mock through an environment variable or flag. Do not edit config or `.env*` files and never start the real backend.
