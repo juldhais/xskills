@@ -5,7 +5,7 @@ Personal Claude Code skills. Each skill is a folder with a `SKILL.md`; run it wi
 | Skill | Purpose |
 |---|---|
 | `xinit` | Create or refresh project agent docs (`CLAUDE.md`, `docs/CODE.md`, `docs/TESTS.md`, `docs/DESIGN.md`, `docs/STATUS.md`) from templates |
-| `xplan` | Interview the user, then draft a plan for a feature or bugfix |
+| `xplan` | Challenge the request, interview the user, then draft a plan for a feature or bugfix |
 | `xstart` | Implement a plan from `xplan`, recording progress in the plan and `docs/STATUS.md` |
 | `xtest` | Write and run tests following `docs/TESTS.md` |
 | `xreview` | Review the current changes and report problems by severity |
@@ -27,7 +27,7 @@ git clone https://github.com/juldhais/xskills.git ~/.claude/skills
 
 ## Typical flow
 1. `/xinit`: set up the project docs.
-2. `/xplan`: clarify and plan the work.
+2. `/xplan`: challenge, clarify and plan the work.
 3. `/xstart`: implement the plan.
 4. `/xtest`: write and run tests.
 5. `/xreview`: review the changes.
