@@ -1,26 +1,25 @@
-# UI design standard
+# UI standard
 
 Applies to {{UI project}}.
 
-## Principles
-- {{Product type}}: {{density, speed, keyboard use}}. Clarity over decoration.
-- Reuse shared components before building new ones.
-- Use theme tokens only. No hard-coded colors or one-off styles.
-
 ## Foundation
-- Stack: {{UI library}}. Brand color/font: {{tokens}}. Icons: {{set}}.
-- Themes: {{light/dark}}. Responsive: {{breakpoints}}.
-- Language: {{UI text language}}. Number/date formats: {{formats}}.
+- Stack: {{UI library}}
+- Brand: {{colour and font tokens}}. Icons: {{set}}
+- Themes: {{light/dark}}. Breakpoints: {{breakpoints}}
+- Language: {{UI language}}. Number and date formats: {{formats}}
+
+## Rules
+- Clarity over decoration. Optimise for {{density, speed, keyboard use}}.
+- Reuse shared components before building new ones.
+- Use theme tokens only. No hard-coded colours or one-off styles.
+- Confirm destructive actions.
+- Handle loading, empty and error states in every data view.
+- Provide visible labels, visible focus and keyboard support.
 
 ## Page patterns
-| Pattern | Building blocks |
+Reference: `{{path}}`
+
+| Page | Components |
 |---|---|
-| {{List page}} | {{components}} |
+| {{List}} | {{components}} |
 | {{Form}} | {{components}} |
-
-Reference implementation: `{{path}}`.
-
-## Interaction
-- Destructive actions confirm.
-- Every data view handles loading, empty and error states.
-- Visible labels, keyboard support, visible focus.

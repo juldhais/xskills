@@ -1,13 +1,11 @@
 # Status
 
-Current effort: {{what is being built}}. Last updated: {{YYYY-MM-DD}}
+Current: {{what is being built}}. Last updated: {{YYYY-MM-DD}}
 
 | Phase | Scope | State |
 |---|---|---|
-| 1 | {{scope}} | Not started / In progress / Done |
+| 1 | {{scope}} | {{Not started / In progress / Done}} |
 
-## Known issues
-See `docs/ISSUES.md`.
+Next: {{next concrete step}}
 
-## Next
-- {{Next concrete step}}
+Known issues: see `docs/ISSUES.md`.
