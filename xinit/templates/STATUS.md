@@ -2,12 +2,20 @@
 
 Current: {{what is being built}}. Last updated: {{YYYY-MM-DD}}
 
+## Progress
 Keep only in-progress items and the last 10 completed, newest first.
 
 | Item | State | Updated |
 |---|---|---|
 | {{scope}} | {{In progress / Done}} | {{YYYY-MM-DD}} |
 
-Next: {{next concrete step}}
+## Active plans
+List only unfinished plans. Remove a plan when it is done.
 
-Known issues: see `docs/ISSUES.md`.
+- `docs/plans/{{name}}.md`: {{goal}} ({{Not started / In progress}})
+
+## Next
+{{next concrete step}}
+
+## Known issues
+See `docs/ISSUES.md`.

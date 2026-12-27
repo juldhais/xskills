@@ -19,5 +19,5 @@ Interview the user until nothing is ambiguous, then draft a plan. Do not write c
    - Validation: commands and acceptance checks
    - Risks and open items
    - Suggested model and effort level, with a one-line reason
-6. Ask where to save it (suggest `docs/plans/<name>.md`, or chat only). Save only after approval.
+6. Ask where to save it (suggest `docs/plans/<name>.md`, or chat only). Save only after approval, then add the file to **Active plans** in `docs/STATUS.md` (if it exists).
 7. Do not implement unless asked.

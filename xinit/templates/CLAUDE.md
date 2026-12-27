@@ -12,7 +12,7 @@
 1. Read the relevant docs below and the code next to the change.
 2. Make the smallest change that satisfies the request.
 3. Validate using `docs/CODE.md` and `docs/TESTS.md`.
-4. Update `docs/STATUS.md` when progress changes, then compact it: keep only in-progress items and the last 10 completed. Delete the rest.
+4. Update `docs/STATUS.md` when progress changes, then compact it: keep only in-progress items and the last 10 completed, and list only unfinished plans. Delete the rest.
 5. Do not commit unless asked. Never commit secrets.
 
 # References
