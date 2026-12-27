@@ -4,11 +4,11 @@ description: Commit and push the current changes. Use when the user runs /xpush 
 ---
 
 # xpush
-Stage, commit and push the current changes with a short commit message.
+Commit and push the current changes.
 
-1. Run `git status` and `git diff` to see what changed. Stop if there is nothing to commit.
-2. Do not stage secrets (`.env*`, keys, credentials) or build output. Warn the user and skip them.
-3. Write a one-sentence commit message: imperative, under ~72 characters, no body, describing what changed.
-4. Run `git add`, `git commit -m "<message>"`, then `git push`. If the branch has no upstream, use `git push -u origin <branch>`.
-5. Never force push, skip hooks or amend. If a step fails, report the error and stop.
+1. Run `git status` and `git diff`. Stop if there is nothing to commit.
+2. Stage the changes. Skip secrets (`.env*`, keys, credentials) and build output, and warn the user.
+3. Commit with one imperative sentence under ~72 characters, no body.
+4. Run `git push`, or `git push -u origin <branch>` if there is no upstream.
+5. Never force push, skip hooks or amend. If a step fails, report it and stop.
 6. Report the commit message, branch and push result.

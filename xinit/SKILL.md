@@ -1,25 +1,22 @@
 ---
 name: xinit
-description: Initialize or refresh a project's agent docs (CLAUDE.md, docs/CODE.md, docs/TESTS.md, docs/DESIGN.md, docs/STATUS.md, docs/ISSUES.md) from templates. Use when the user runs /xinit or asks to set up or standardize project docs for AI agents.
+description: Create or refresh a project's agent docs from templates. Use when the user runs /xinit or asks to set up or standardise project docs for AI agents.
 ---
 
 # xinit
-Create or update the agent docs from `templates/` (next to this file):
+Create or update these docs from `templates/` (next to this file):
 
-| File | Purpose |
-|---|---|
-| `CLAUDE.md` | Entry point: summary, principles, workflow, links (max ~40 lines) |
-| `docs/CODE.md` | Code standard, structure, validation commands |
-| `docs/TESTS.md` | Testing standard: levels, rules, commands |
-| `docs/DESIGN.md` | UI design standard (skip if the project has no UI) |
-| `docs/STATUS.md` | Development progress |
-| `docs/ISSUES.md` | Issue tracker (open and done issues) |
+- `CLAUDE.md`: entry point, max ~40 lines, links every other doc
+- `docs/CODE.md`: code standard and validation commands
+- `docs/TESTS.md`: testing standard
+- `docs/DESIGN.md`: UI standard (skip if no UI)
+- `docs/STATUS.md`: progress
+- `docs/ISSUES.md`: issue tracker
 
-## Steps
-1. Inspect the repo (read-only): root, package/solution files, existing `CLAUDE.md`, `README`, `docs/`, test/lint commands, test folders and frameworks.
-2. Ask the user only for what the repo cannot tell (stack, UI framework, goal), in one batch.
-3. Write each file from its template. `CLAUDE.md` must link every other doc in its References. Fill placeholders with facts from the repo, delete sections that do not apply, and mark unknowns `TODO(user)`.
-4. If docs already exist, keep their rules and move them to the right file. Tell the user about any rule you drop. Do not delete user files. Keep existing issues in `docs/ISSUES.md`.
-5. Keep it short: rules, not prose. Link between files instead of repeating.
-6. Verify that linked paths exist and run the listed commands (or mark them unverified).
+1. Inspect the repo: structure, existing docs, build/test/lint commands.
+2. Ask only what the repo cannot tell, in one batch.
+3. Fill the templates with facts. Delete sections that do not apply. Mark unknowns `TODO(user)`.
+4. Keep existing rules and issues, moved to the right file. Report any rule you drop. Never delete user files.
+5. Write short rules, not prose. Link instead of repeating.
+6. Check that links resolve and run the listed commands.
 7. Report files changed, `TODO(user)` items and unverified commands. Do not commit unless asked.
