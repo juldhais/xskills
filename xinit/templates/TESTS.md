@@ -8,7 +8,7 @@
 |---|---|---|---|
 | Unit | {{pure logic, no I/O}} | `{{path}}` | `{{command}}` |
 | Integration | {{DB, API, queues with real or containerised deps}} | `{{path}}` | `{{command}}` |
-| E2E | {{critical user flows}} | `{{path}}` | `{{command}}` (manual browser checks: `/xtestweb`) |
+| E2E | {{critical user flows}} | `{{path}}` | `{{command}}` |
 
 ## Rules
 - New logic gets unit tests. New endpoints and integrations get integration tests.
