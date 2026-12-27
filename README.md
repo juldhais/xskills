@@ -8,6 +8,7 @@ Personal Claude Code skills. Each skill is a folder with a `SKILL.md`; run it wi
 | `xplan` | Interview the user, then draft a plan for a feature or bugfix |
 | `xstart` | Implement a plan from `xplan`, recording progress in the plan and `docs/STATUS.md` |
 | `xtest` | Write and run tests following `docs/TESTS.md` |
+| `xreview` | Review the current changes and report problems by severity |
 | `xpull` | Pull the latest changes and resolve merge conflicts |
 | `xpush` | Commit with a one-sentence message and push |
 | `xskill` | Create a new skill |
@@ -29,7 +30,8 @@ git clone https://github.com/juldhais/xskills.git ~/.claude/skills
 2. `/xplan`: clarify and plan the work.
 3. `/xstart`: implement the plan.
 4. `/xtest`: write and run tests.
-5. `/xpush`: commit and push. Use `/xpull` to sync first.
+5. `/xreview`: review the changes.
+6. `/xpush`: commit and push. Use `/xpull` to sync first.
 
 ## Layout
 ```

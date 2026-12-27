@@ -5,7 +5,7 @@
     {
       "name": "xskills",
       "source": "./",
-      "description": "Skills for project docs, planning, implementing, testing and git",
+      "description": "Skills for project docs, planning, implementing, testing, reviewing and git",
       "version": "1.0.0"
     }
   ]
