@@ -12,7 +12,6 @@ Personal Claude Code skills. Each skill is a folder with a `SKILL.md`; run it wi
 | `xverify` | Verify `xreview` findings by testing each one, then ask which to fix |
 | `xpull` | Pull the latest changes and resolve merge conflicts |
 | `xpush` | Commit with a one-sentence message and push |
-| `xskill` | Create a new skill |
 
 ## Install
 From the Claude Code plugin marketplace:
@@ -43,4 +42,4 @@ git clone https://github.com/juldhais/xskills.git ~/.claude/skills
 ```
 
 ## Adding a skill
-Run `/xskill`. Keep the description to one short sentence plus the trigger.
+Add `<name>/SKILL.md`, then list it in `.claude-plugin/plugin.json` and the table above. Keep the description to one short sentence plus the trigger.
